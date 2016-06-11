@@ -1,1 +1,0 @@
-If you're seeing this then you have incredible timing or I didn't delete the page like I had planned.
